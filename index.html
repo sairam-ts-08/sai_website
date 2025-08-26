@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>saii.in</title>
+    <link rel="icon" href="logosai2.png" />
+    <style>
+        /* *{
+        font-family: Arial, Helvetica, sans-serif;
+    } */
+        body {
+            margin: 0;
+            padding: 0;
+            /* background-image: url(amazonpage.jpg); */
+            /* background: url(amazonpage.jpg); */
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            background-color: black;
+            align-items: center;
+            padding: 7px;
+            padding-bottom: 8px;
+            position: fixed;
+            z-index: 1;
+            width: 100%;
+            top: 0;
+
+
+        }
+
+        .nav {
+            display: flex;
+            gap: 22px;
+            position: relative;
+            top: 5px;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            font-size: large;
+        }
+
+        .border_two {
+            background-color: #1c2b38;
+            padding: 8px;
+            padding-left: 10px;
+            box-shadow: -1px 1px 5px black;
+            margin-top: 63px;
+            position: sticky;
+            top: 60px;
+
+
+        }
+
+        .border_two a {
+            color: white;
+            text-decoration: none;
+            padding-right: 20px;
+        }
+
+        .child {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .child h2 {
+            font-size: 35px;
+            font-weight: 400;
+        }
+
+        .child h3 {
+            font-weight: 1000;
+        }
+
+        .child p {
+            font-style: italic;
+            position: relative;
+            right: 5px;
+        }
+
+        .input {
+            background: linear-gradient(25deg, rgb(14, 13, 13), rgb(147, 142, 142));
+            color: white;
+            width: 110px;
+            height: 32px;
+            border-radius: 8px;
+            position: relative;
+            right: 5px;
+            border: 0;
+            border: 1px solid grey;
+            /* border: 0px; */
+        }
+
+        .boy {
+            display: block;
+            width: 250px;
+            color: black;
+        }
+
+        .pink {
+
+            width: fit-content;
+            padding: 8px;
+            margin-bottom: 25px;
+            background-color: white;
+            /* border: 1px solid black; */
+            box-shadow: 4px 4px 10px black;
+        }
+
+        .pink a {
+            text-decoration: none;
+        }
+
+        .boss {
+            display: flex;
+            margin-top: 20px;
+            justify-content: space-evenly;
+            /* margin-top: 200px; */
+
+        }
+
+        .intro {
+            display: flex;
+            gap: 30px;
+            /* align-items: center; */
+            padding-left: 8px;
+            padding-bottom: 8px;
+            padding-left: 8px;
+            padding-top: 8px;
+            padding-right: 5px;
+            justify-content: space-evenly;
+            width: fit-content;
+            background-color: rgb(137, 134, 134);
+            border-radius: 6px;
+
+        }
+
+        .white {
+            color: white;
+        }
+
+        .button {
+            width: 150px;
+            height: 32px;
+            background-color: black;
+            color: white;
+            border-radius: 7px;
+            border: 1px solid white;
+            /* margin-top: 35px; */
+
+        }
+
+        .decathlon {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+            text-align: center;
+            padding-top: 20px;
+            padding-bottom: 20px;
+        }
+
+        .decathlon div p {
+            color: black;
+            margin: 0;
+        }
+
+        .decathlon div img {
+            width: 170px;
+            height: 200px;
+        }
+
+        .deck {
+            padding: 5px;
+            /* box-shadow: 4px 4px 10px black; */
+            border: 1px solid black;
+        }
+
+        .offers {
+            display: flex;
+            justify-content: center;
+            position: relative;
+            /* left: 5px; */
+
+
+        }
+
+        .offers img {
+            width: 350px;
+            height: 400px;
+        }
+
+        .mop {
+            background-color: white;
+            font-size: 15px;
+            /* width: 100px;
+        height: 50px; */
+        }
+
+        .custom {
+            width: 230px;
+            height: 32px;
+            border-radius: 30px;
+            background-color: #FFD814;
+            border: 0px;
+            position: relative;
+            bottom: 3px;
+            font-size: 14px;
+        }
+
+        .topper {
+            width: 100%;
+            height: 50px;
+            border: 0;
+            background-color: #294052;
+            color: white;
+            margin-top: 12px;
+        }
+
+        .goat {
+            color: rgb(214, 210, 210);
+            text-decoration: none;
+            position: relative;
+            left: 70px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+
+        }
+
+        .meesho {
+            width: 200px;
+            height: 70px;
+            font-size: larger;
+            border-radius: 9px;
+            border: 0;
+            position: relative;
+            top: 250px;
+            right: 179px;
+
+        }
+
+        .middle {
+            color: white;
+            font-size: 50px;
+            font-weight: 500;
+            margin: 0;
+            display: flex;
+            justify-content: end;
+            position: relative;
+            right: 40px;
+            top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="top">
+        <div class="header">
+
+            <div style="position: relative; top: 1px;">
+                <img src="loginsai.png" alt="" width="75px" height="45px">
+            </div>
+
+            <div style="position: relative; left: 40px;">
+                <form method="post" action="">
+                    <select
+                        style="width: 45px;height: 36px; position: relative;left: 4px; top: 0.5px; border-radius: 4px 0 0 4px; background-color: rgb(161, 161, 161); border: 1px solid black;">
+                        <option value="0" selected hidden>All</option>
+                        <option value="1" class="mop">table</option>
+                        <option value="2" class="mop">chair</option>
+                        <option value="3" class="mop">book</option>
+                    </select>
+                    <span>
+                        <input type="text" placeholder="Search here"
+                            style="width: 500px; height: 32px; border: 1px solid black;">
+                        <input type="submit" value="🔍︎"
+                            style="width: 40px; height: 36.6px; position: relative; top: 1.2px; right: 4px;border-radius: 0 4px 4px 0; background-color: #f7b85b; border: 1px solid black;">
+                    </span>
+
+                </form>
+            </div>
+
+            <div class="nav">
+
+                <a href="own_brand.html" style="position: relative; right: 40px;">Home</a>
+                <a href="login_page.html" style="font-size: 15px; position: relative; right: 20px;">hey!!,<h4
+                        style="margin: 0; font-size: 18px; font-weight: 400;">Login</h4></a>
+                <a href="" style="font-size: 15px; position: relative; right: 10px;">Returns<h3
+                        style="margin: 0; font-size: 18px; font-weight: 400;">&Orders</h3></a>
+                <a href="" style="position: relative; right: 10px; "><img src="addkart.png" alt="" width="35px"
+                        height="35px"></a>
+            </div>
+        </div>
+
+        <div class="border_two">
+            <a href="">☰</a>
+            <a href="">Fresh</a>
+            <a href="">Mx player</a>
+            <a href="">Sell</a>
+            <a href="">Bestsellers</a>
+            <a href="">Todays Deal</a>
+            <a href="">Mobile</a>
+            <a href="">Customer Service</a>
+            <a href="">Prime</a>
+            <a href="">Fashion</a>
+            <a href="">New Releases</a>
+            <a href="">Electronics</a>
+            <a href="">Home & Kitchen</a>
+        <div>
+            
+    </header>
+
+    <section class="move">
+        <div class="section_two"
+            style="background: linear-gradient(0deg,white,rgb(250, 199, 207),#6EC6FF,rgb(250, 199, 207) ); height: 230px; padding: 1px;">
+            <div class="child">
+
+                <h2>World Wide Grand Opening Celebration!!</h2>
+                <h3 style="font-weight: bolder;">Freedom Sale is live!</h3>
+                <p>Celebrate the month of freedom and joy with us Freedom Sale.
+                    The Freedom Sale provides you an opportunity to shop through a wide range of products from the best
+                    brands across the world</p>
+                <form action="#" method="post">
+                    <input type="submit" value="Explore More" class="input">
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="boss">
+
+        <div class="pink">
+            <a href="table(HTML&CSS)/table(HTML&CSS).html"><img src="mixer.webp" alt="" width="300" height="250"></a>
+            <a class="boy" href="table(HTML&CSS)/table(HTML&CSS).html" style="padding-left: 5px;"> Up to 75% off |
+                Electronics & Accessories</a>
+        </div>
+
+        <div class="pink">
+            <a href="table(HTML&CSS)/table(HTML&CSS).html"><img src="iphone_14_5g_-_red_1_3.jpg" alt="" width="300"
+                    height="250"></a>
+            <a class="boy" href="table(HTML&CSS)/table(HTML&CSS).html" style="padding-left: 5px;">Up to 40% off | Best
+                flagship phones on sale</a>
+        </div>
+
+
+
+        <div class="pink">
+            <a href="table(HTML&CSS)/table(HTML&CSS).html"><img src="books-education-school-literature-51342.webp"
+                    alt="" width="300" height="250"></a>
+            <a class="boy" href="table(HTML&CSS)/table(HTML&CSS).html" style="padding-left: 5px;"> Minimum 50% off |
+                Amazon Book Brands & more</a>
+        </div>
+
+        <div class="pink">
+            <a href="table(HTML&CSS)/table(HTML&CSS).html"><img src="washingmachine.jpg" alt="" width="300"
+                    height="250"></a>
+            <a class="boy" href="table(HTML&CSS)/table(HTML&CSS).html"
+                style="padding-left: 5px; padding-bottom: 20px;">Up to 80% off | Home, kitchen </a>
+        </div>
+
+    </section>
+
+    <section>
+        <div style="display: flex; justify-content: center; padding: 10px;">
+            <div class="intro">
+                <div>
+                    <img src="xbox.jpg" alt="" width="250px" height="250px"
+                        style="border-radius: 7px 0 0 7px; display: flex; align-items: center;">
+                </div>
+                <div>
+                    <h3 class="white"> About </h3>
+                    <p class="white" style="width: 1130px;">
+                        Playing together is better when we save together.
+                        Browse Xbox sales and specials for deals on the latest Xbox games, consoles,
+                        accessories and more to take your play to the next level. Jump into galactic gaming and great
+                        discounts.
+                        Enjoy deep discounts on Xbox games and DLC.The Revolution Receive an Xbox gift card?Enjoy member
+                        deals and
+                        discounts with Game Pass. Explore which offers are available with your Game Pass plan. Save up
+                        to 50% on selected
+                        Xbox Series X|S, Xbox One and backward compatible Xbox 360 titles, as well as deals on add-ons
+                        and consumables.
+                    </p>
+                    <form action="#" method="post">
+                        <input type="submit" value="Click Here" class="button">
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section>
+
+        <div class="decathlon">
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="1.jpg" alt="">
+                    <p>Show all sports</p>
+                </a>
+            </div>
+
+
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="2.jpg" alt="">
+                    <p>Skating</p>
+                </a>
+            </div>
+
+
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="3.jpg" alt="">
+                    <p>Training</p>
+                </a>
+            </div>
+
+
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="4.jpg" alt="">
+                    <p>Hiking & Trekking</p>
+                </a>
+            </div>
+
+
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="5.jpg" alt="">
+                    <p>Football</p>
+                </a>
+            </div>
+
+
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="6.jpg" alt="">
+                    <p>Running</p>
+                </a>
+            </div>
+
+
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="7.jpg" alt="">
+                    <p>Camping</p>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+        <div class="decathlon" style="padding: 15px;">
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="8.jpg" alt="">
+                    <p>Swimming</p>
+                </a>
+            </div>
+
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="9.jpg" alt="">
+                    <p>Show all sports</p>
+                </a>
+            </div>
+
+
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="10.jpg" alt="">
+                    <p>Skating</p>
+                </a>
+            </div>
+
+
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="11.jpg" alt="">
+                    <p>Training</p>
+                </a>
+            </div>
+
+
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="12.jpg" alt="">
+                    <p>Hiking & Trekking</p>
+                </a>
+            </div>
+
+
+            <div class="deck">
+                <a href="" style="text-decoration: none;">
+                    <img src="13.jpg" alt="">
+                    <p>Football</p>
+                </a>
+            </div>
+
+
+            <div class="deck" class="a">
+                <a href="" style="text-decoration: none;">
+                    <img src="14.jpg" alt="">
+                    <p>Running</p>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section style="margin-top: 15px;">
+        <div style="width: 1500px; height: 430px; background: url(meesho.jpg); position: relative;left: 15px;">
+            <div style="display: flex; justify-content: end; align-items: flex-end;">
+                <a href="">
+                    <input type="submit" value="click here" class="meesho">
+                </a>
+            </div>
+
+            <div>
+                <p style="position: relative;right: 118px;" class="middle">E - Shopping</p>
+                <p class="middle">Trusted by Many</p>
+            </div>
+
+        </div>
+    </section>
+    <section>
+        <h2 style="margin-left: 55px; margin-bottom: 2px;">Pick what you love, at your price!</h2>
+    </section>
+    <section>
+        <div class="offers">
+
+            <div>
+                <a href="#"><img src="gift1.png" alt=""></a>
+            </div>
+
+
+            <div>
+                <a href="#"><img src="gift2.png" alt=""></a>
+            </div>
+
+
+            <div>
+                <a href="#"><img src="gift3.png" alt=""></a>
+            </div>
+
+
+            <div>
+                <a href="#"><img src="gift4.png" alt=""></a>
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <section
+        style="margin-top: 10px; margin-bottom: 20px; background: linear-gradient(white,rgb(250, 199, 207),#6EC6FF,rgb(250, 199, 207),white);">
+
+        <div style="display: flex;justify-content: space-evenly; position: relative; ">
+            <div style="display: inline-block; background-color: white;">
+                <img src="girl.png" alt="" width="230px" height="542px" style="border-radius: 5px 5px 5px 5px;">
+            </div>
+
+            <div>
+                <div
+                    style="display: flex; gap: 10px; width: fit-content;padding: 10px; height: fit-content; background-color: white;">
+                    <div>
+                        <div>
+                            <a href="#" style="text-decoration: none; color: black;">
+                                <img src="r1.jpg" alt="" width="160px">
+                                <p style="width: 160px;margin: 0;">under 199 | Cleaning</p>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r2.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">Under 499 | Bathroom</p>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r3.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">Under 399 | Home Tools</p>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r4.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">Under 299 | Wallpapers</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    style="display: flex; gap: 10px; width: fit-content;padding: 10px; height: fit-content; margin-top: 10px; background-color: white;">
+                    <div>
+                        <div>
+                            <a href="#" style="text-decoration: none; color: black;">
+                                <img src="r5.jpg" alt="" width="160px">
+                                <p style="width: 160px;margin: 0;">Cleaning accessories</p>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r6.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">Tyre & rim care</p>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r7.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">Helmets</p>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r8.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">Vacuum Cleaner</p>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div>
+                <div
+                    style="display: flex; gap: 10px; width: fit-content;padding: 10px; height: fit-content; background-color: white;">
+                    <div>
+                        <div>
+                            <a href="#" style="text-decoration: none; color: black;">
+                                <img src="r9.jpg" alt="" width="160px">
+                                <p style="width: 160px;margin: 0;">Air conditioners</p>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r10.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">Refrigeators</p>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r11.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">Microwaves</p>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r12.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">Washing Machine</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    style="display: flex; gap: 10px; width: fit-content;padding: 10px; height: fit-content; margin-top: 10px; background-color: white;">
+                    <div>
+                        <div>
+                            <a href="#" style="text-decoration: none; color: black;">
+                                <img src="r13.jpg" alt="" width="160px">
+                                <p style="width: 160px;margin: 0;">Budget Screen</p>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r14.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">Big Screens</p>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r15.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">4k TVs |no cost EMI</p>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#" style="text-decoration: none;  color: black;">
+                                <img src="r16.jpg" alt="" width="160px">
+                                <p style="width: 160px; margin: 0;">Ultra Premium</p>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+            <div style="display: inline-block;">
+                <img src="boy.png" alt="" width="230px" height="542px" style="border-radius: 5px 5px 5px 5px;">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <a href="#">
+                <input type="submit" value="Back to top ⇧" class="topper">
+            </a>
+        </div>
+
+
+        <div
+            style="background-color: #1c2b38; color: white; display: flex; justify-content: center;gap: 60px; font-family: Arial, Helvetica, sans-serif; padding-bottom: 50px;">
+
+            <div>
+                <h3>Get to Know About Us</h3>
+                <a href="" style="color: rgb(214, 210, 210); text-decoration: none; font-size: 14px;">
+                    <p>About Website</p>
+                    <p>Careers</p>
+                    <p>Press Releases</p>
+                    <p>Website Science</p>
+                </a>
+            </div>
+
+
+            <div>
+                <h3>Get to Know About Us</h3>
+                <a href="" style="color: rgb(214, 210, 210); text-decoration: none; font-size: 14px;">
+                    <p>Facebook</p>
+                    <p>Twitter</p>
+                    <p>Instagram</p>
+                </a>
+            </div>
+
+
+            <div>
+                <h3>Make Money with Us</h3>
+                <a href="" style="color: rgb(214, 210, 210); text-decoration: none; font-size: 14px;">
+                    <p>Sell on with-us</p>
+                    <p>Sell under our web Accelerator</p>
+                    <p>Protect and Build Your Brand</p>
+                    <p> Global Selling</p>
+                    <p>Supply to our Company</p>
+                    <p>Become an Affiliate</p>
+                    <p>Fulfilment by Us</p>
+                    <p>Advertise Your Products</p>
+                </a>
+            </div>
+
+
+            <div>
+                <h3>Let Us Help You</h3>
+                <a href="" style="color: rgb(214, 210, 210); text-decoration: none; font-size: 14px;">
+                    <p>Your Account</p>
+                    <p>Returns Centre</p>
+                    <p>Recalls and Product Safety Alerts</p>
+                    <p>100% Purchase Protection</p>
+                    <p>App Download</p>
+                    <p>Help</p>
+                </a>
+
+            </div>
+
+
+        </div>
+
+        <div style="margin-top: 0.8px;">
+            <div>
+                <hr style="margin: 0; background-color: rgb(214, 210, 210);">
+                <div style="background-color: #1c2b38; display: flex;justify-content: center;">
+
+                    <form action="">
+                        <button
+                            style="background-color: #1c2b38; color: rgb(214, 210, 210); border: 0; border: 1px solid rgb(214, 210, 210); margin-top: 60px; margin-bottom: 50px;padding-left: 30px; padding-right: 30px;  padding-top: 8px; padding-bottom: 8px; border-radius: 4px; position: relative; right: 28px;">
+                            <img src="india.png" alt="" width="15px" height="13px"
+                                style="position: relative; top: 1px;"> India
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div
+                style="background-color: #1e252c; height: 50px; display: flex; justify-content: center; padding: 10px;">
+                <a href="" class="goat">Conditions of Use & Sale</a>
+                <a href="" class="goat">Interest-Based Ads</a>
+                <a href="" class="goat">Privacy Notice</a>
+                <p
+                    style="color: rgb(214, 210, 210); position: relative; right: 220px; top: 8px; font-family: Arial, Helvetica, sans-serif; font-size: 14px;">
+                    © 2025, saii.in, Inc. or its affiliates</p>
+            </div>
+        </div>
+
+
+    </footer>
+
+</body>
+
+</html>
